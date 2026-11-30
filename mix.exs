@@ -30,7 +30,7 @@ defmodule Postern.MixProject do
     [
       {:gen_lsp, "~> 0.11.3"},
       {:jason, "~> 1.4"},
-      {:postgrex, "~> 0.22.4"},
+      {:postgrex, "~> 0.23.0"},
       {:burrito, "~> 1.6", only: :prod},
       {:usage_rules, "~> 1.2", only: [:dev, :test], runtime: false},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
